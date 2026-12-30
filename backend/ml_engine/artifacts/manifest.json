@@ -1,0 +1,54 @@
+{
+  "trained_at": "2026-12-29T08:04:21.958150+00:00",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT"
+  ],
+  "interval": "1h",
+  "horizon_bars": 6,
+  "threshold_pct": 0.45,
+  "total_samples": 3780,
+  "models": {
+    "xgboost": {
+      "version": "xgboost_v20261229_0804",
+      "metrics": {
+        "accuracy": 0.3095,
+        "macro_f1": 0.2865,
+        "log_loss": 1.25,
+        "directional_hit_rate": 0.4202,
+        "walk_forward_mean_acc": 0.3779,
+        "val_samples": 756,
+        "class_distribution_val": {
+          "0": 233,
+          "1": 211,
+          "2": 312
+        }
+      }
+    },
+    "random_forest": {
+      "version": "rf_v20261229_0804",
+      "metrics": {
+        "accuracy": 0.332,
+        "macro_f1": 0.3093,
+        "log_loss": 1.1901,
+        "directional_hit_rate": 0.433,
+        "walk_forward_mean_acc": 0.3524,
+        "val_samples": 756
+      }
+    },
+    "lstm": {
+      "version": "lstm_v20261229_0804",
+      "metrics": {
+        "accuracy": 0.3324,
+        "macro_f1": 0.3064,
+        "log_loss": 1.4515,
+        "directional_hit_rate": 0.5085,
+        "return_mae_pct": 1.3017,
+        "val_samples": 740
+      }
+    }
+  },
+  "disclaimer": "Out-of-sample walk-forward metrics on historical data do not guarantee future performance."
+}
