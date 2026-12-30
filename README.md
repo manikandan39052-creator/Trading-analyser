@@ -6,7 +6,8 @@
 
 ## Verified Android Release APK
 
-- **GitHub Release Download:** [TradeMind AI v1.0.0 APK](https://github.com/manikandan39052-creator/Trading-analyser/releases/tag/v1.0.0)
+- **GitHub Direct APK Download:** [Download `app-release.apk` (`apk-release` branch)](https://github.com/manikandan39052-creator/Trading-analyser/raw/apk-release/app-release.apk)
+- **GitHub Release Page:** [TradeMind AI v1.0.0](https://github.com/manikandan39052-creator/Trading-analyser/releases/tag/v1.0.0)
 - **Local Build Path:** `mobile/build/app/outputs/flutter-apk/app-release.apk`
 - **File size:** `54.4 MB` (`52 MiB`)
 - **Package ID:** `com.trademind.trademind_ai` (`TradeMind AI` v1.0.0+1)
